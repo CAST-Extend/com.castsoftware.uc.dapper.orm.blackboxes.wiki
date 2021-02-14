@@ -62,7 +62,11 @@ These persistence / data access methods need a definition for the security analy
 | Library name             | namespace or class               | support                           |
 | -------------------------|:-------------------------------- |:--------------------------------- |
 | Dapper ORM Oracle        | Dapper.Oracle.OracleDynamicParameters | not yet                         |
+| Dapper Plus    | extends your IDbConnection with high-performance bulk operations: BulkInsert, BulkUpdate, BulkDelete, BulkMerge, and more.| not yet |
+| Z.EntityFramework.Extensions   | extends your DbContext with high-performance bulk operations: BulkSaveChanges, BulkInsert, BulkUpdate, BulkDelete, BulkMerge, and more.| not yet |
+| Many other EF extenders        |   | not yet                         |
 
+It seems Dapper and Dapper Plus, as well as Z.EntityFramework.Extensions, are all from ZZZ Projects   
 
 
 <a name="AIPcompatibility"></a>
