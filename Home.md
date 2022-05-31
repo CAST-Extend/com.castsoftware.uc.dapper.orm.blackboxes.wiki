@@ -167,4 +167,7 @@ none
 * no sanitization defined   
 
 ## Version 2.2.0 Release Notes
+* Addition of all methods of class Dapper.SqlMapper   
+
+## Version 2.3.0 Release Notes
 * future release, based on feedback of previous ones
