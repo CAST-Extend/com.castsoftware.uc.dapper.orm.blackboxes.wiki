@@ -54,8 +54,8 @@ These persistence / data access methods need a definition for the security analy
 
 | Library name             | namespace or class               | promoted in AIP since V. |promoted in .Net Analyzer since V. |
 | -------------------------|:-------------------------------- |:------------------------ |:--------------------------------- |
-| Dapper ORM | Dapper.SqlMapper                               | 8.3.31                   |not yet                      |
-| Dapper ORM | Dapper.DynamicParameters                       | 8.3.31                   |not yet                      |
+| Dapper ORM | Dapper.SqlMapper                               | 8.3.31                   | 1.4.9-funcrel                     |
+| Dapper ORM | Dapper.DynamicParameters                       | 8.3.31                   | not yet                           |
 
 
 **Upside** (not yet supported) :  
